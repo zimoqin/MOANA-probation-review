@@ -1,0 +1,7 @@
+*
+!index.html
+!hand-landmarker.task
+!vision_wasm_internal.js.gz
+!vision_wasm_internal.wasm.gz
+!vision_wasm_nosimd_internal.js.gz
+!vision_wasm_nosimd_internal.wasm.gz
